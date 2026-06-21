@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD. Ibrahim Chowdhury — AI Data Analyst</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0B1623;color:#D8E4F0;font-size:15px;line-height:1.7;}
+:root{
+  --navy:#0B1623;
+  --navy2:#111F30;
+  --navy3:#172840;
+  --accent:#3B82F6;
+  --accent2:#60A5FA;
+  --text:#D8E4F0;
+  --muted:#7A95B0;
+  --border:rgba(255,255,255,0.07);
+}
+a{color:var(--accent2);text-decoration:none;}
+nav{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 2.5rem;background:rgba(11,22,35,0.96);border-bottom:0.5px solid var(--border);backdrop-filter:blur(8px);}
+.nav-logo{font-size:15px;font-weight:600;color:#fff;letter-spacing:0.02em;}
+.nav-links{display:flex;gap:2rem;}
+.nav-links a{font-size:13px;color:var(--muted);transition:color 0.2s;}
+.nav-links a:hover{color:var(--accent2);}
+
+/* HERO */
+.hero{padding:5rem 2.5rem 4rem;border-bottom:0.5px solid var(--border);max-width:860px;margin:0 auto;}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--accent2);background:rgba(59,130,246,0.1);padding:4px 14px;border-radius:100px;border:0.5px solid rgba(96,165,250,0.2);margin-bottom:1.5rem;}
+.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent2);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.4;}}
+.hero h1{font-size:40px;font-weight:600;color:#fff;line-height:1.15;margin-bottom:0.6rem;}
+.hero h1 span{color:var(--accent2);}
+.hero-sub{font-size:15px;color:var(--muted);max-width:520px;margin-bottom:2rem;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:2.5rem;}
+.btn-p{background:var(--accent);color:#fff;padding:10px 22px;border-radius:8px;font-size:13px;font-weight:500;border:none;cursor:pointer;}
+.btn-p:hover{background:#2563EB;}
+.btn-s{background:transparent;color:var(--text);padding:10px 22px;border-radius:8px;font-size:13px;font-weight:500;border:0.5px solid rgba(255,255,255,0.18);cursor:pointer;}
+.btn-s:hover{background:rgba(255,255,255,0.05);}
+.hero-stats{display:flex;gap:2.5rem;padding-top:2rem;border-top:0.5px solid var(--border);}
+.stat-num{font-size:24px;font-weight:600;color:#fff;}
+.stat-label{font-size:12px;color:var(--muted);}
+
+/* SECTIONS */
+section{padding:3.5rem 2.5rem;border-bottom:0.5px solid var(--border);max-width:860px;margin:0 auto;}
+.sec-tag{font-size:11px;color:var(--accent2);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.4rem;}
+.sec-title{font-size:24px;font-weight:600;color:#fff;margin-bottom:0.3rem;}
+.sec-sub{font-size:14px;color:var(--muted);margin-bottom:2rem;}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.acard{background:var(--navy2);border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;}
+.acard i{font-size:20px;color:var(--accent2);margin-bottom:0.5rem;}
+.acard h3{font-size:14px;font-weight:500;color:#fff;margin-bottom:0.3rem;}
+.acard p{font-size:13px;color:var(--muted);line-height:1.6;}
+.skills-wrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.5rem;}
+.pill{font-size:12px;color:var(--accent2);background:rgba(59,130,246,0.1);border:0.5px solid rgba(96,165,250,0.18);padding:4px 13px;border-radius:100px;}
+
+/* EXPERIENCE */
+.timeline{display:flex;flex-direction:column;gap:1rem;}
+.tcard{background:var(--navy2);border:0.5px solid var(--border);border-radius:12px;padding:1.25rem 1.5rem;display:flex;gap:1.25rem;align-items:flex-start;}
+.tcard-icon{width:40px;height:40px;border-radius:10px;background:rgba(59,130,246,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.tcard-icon i{font-size:20px;color:var(--accent2);}
+.tcard-role{font-size:15px;font-weight:500;color:#fff;}
+.tcard-company{font-size:13px;color:var(--accent2);margin-bottom:0.3rem;}
+.tcard-period{font-size:12px;color:var(--muted);margin-bottom:0.5rem;}
+.tcard-desc{font-size:13px;color:var(--muted);line-height:1.6;}
+
+/* SKILLS */
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.skill-cat{background:var(--navy2);border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;}
+.skill-cat h3{font-size:13px;font-weight:500;color:var(--accent2);margin-bottom:0.75rem;display:flex;align-items:center;gap:6px;}
+.skill-cat h3 i{font-size:16px;}
+.skill-pills{display:flex;flex-wrap:wrap;gap:6px;}
+.skill-pill{font-size:12px;color:var(--text);background:rgba(255,255,255,0.06);border:0.5px solid var(--border);padding:3px 10px;border-radius:6px;}
+
+/* PROJECTS */
+.proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.proj-card{background:var(--navy2);border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;}
+.proj-badge{display:inline-block;font-size:11px;color:var(--accent2);background:rgba(59,130,246,0.1);border:0.5px solid rgba(96,165,250,0.2);padding:2px 9px;border-radius:100px;margin-bottom:0.6rem;}
+.proj-card h3{font-size:15px;font-weight:500;color:#fff;margin-bottom:0.3rem;}
+.proj-card p{font-size:13px;color:var(--muted);}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.citem{display:flex;align-items:center;gap:12px;background:var(--navy2);border:0.5px solid var(--border);border-radius:12px;padding:1rem 1.25rem;}
+.citem i{font-size:20px;color:var(--accent2);flex-shrink:0;}
+.clabel{font-size:11px;color:var(--muted);}
+.cval{font-size:13px;color:#fff;font-weight:500;}
+
+footer{padding:1.5rem 2.5rem;display:flex;justify-content:space-between;align-items:center;max-width:860px;margin:0 auto;}
+.footer-copy{font-size:12px;color:var(--muted);}
+.footer-links{display:flex;gap:1.25rem;}
+.footer-links a{font-size:12px;color:var(--muted);}
+.footer-links a:hover{color:var(--accent2);}
+
+@media(max-width:600px){
+  nav{padding:1rem 1.25rem;}.nav-links{gap:1rem;}
+  .hero{padding:3rem 1.25rem 2.5rem;}
+  .hero h1{font-size:28px;}
+  .hero-stats{gap:1.5rem;}
+  section{padding:2.5rem 1.25rem;}
+  .about-grid,.skills-grid,.proj-grid,.contact-grid{grid-template-columns:1fr;}
+  .hero-btns{flex-direction:column;}
+  .btn-p,.btn-s{text-align:center;}
+  footer{flex-direction:column;gap:0.75rem;text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-logo">Ibrahim Chowdhury</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">Open to opportunities · Dhaka, Bangladesh</div>
+  <h1>MD. <span>Ibrahim</span><br>Chowdhury</h1>
+  <p class="hero-sub">AI Data Analyst with hands-on experience in SEO, photo annotation, and digital marketing. Passionate about data, design, and making things work.</p>
+  <div class="hero-btns">
+    <a href="#contact"><button class="btn-p">Get in touch</button></a>
+    <a href="#experience"><button class="btn-s">View experience</button></a>
+  </div>
+  <div class="hero-stats">
+    <div><div class="stat-num">2+</div><div class="stat-label">Years experience</div></div>
+    <div><div class="stat-num">2</div><div class="stat-label">Companies worked</div></div>
+    <div><div class="stat-num">3</div><div class="stat-label">Core skill areas</div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sec-tag">Who I am</div>
+  <div class="sec-title">About me</div>
+  <p class="sec-sub">A data-focused professional with a background in SEO, annotation, and digital content.</p>
+  <div class="about-grid">
+    <div class="acard">
+      <i class="ti ti-map-pin"></i>
+      <h3>Location</h3>
+      <p>Based in Dhaka-1000, Bangladesh. Available for remote and on-site roles.</p>
+    </div>
+    <div class="acard">
+      <i class="ti ti-briefcase"></i>
+      <h3>Current focus</h3>
+      <p>Working as an AI Data Analyst — annotating, evaluating, and improving AI model outputs.</p>
+    </div>
+    <div class="acard">
+      <i class="ti ti-chart-bar"></i>
+      <h3>Background</h3>
+      <p>1 year of SEO at Codeartistry, followed by photo annotation work at Arc Annotation.</p>
+    </div>
+    <div class="acard">
+      <i class="ti ti-language"></i>
+      <h3>Languages</h3>
+      <p>Bengali (native), English (basic communication — can read, write, and speak for professional use).</p>
+    </div>
+  </div>
+  <div class="skills-wrap">
+    <span class="pill">AI Data Annotation</span>
+    <span class="pill">SEO</span>
+    <span class="pill">Digital Marketing</span>
+    <span class="pill">Canva Design</span>
+    <span class="pill">Photo Annotation</span>
+    <span class="pill">Data Analysis</span>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="sec-tag">Work history</div>
+  <div class="sec-title">Experience</div>
+  <p class="sec-sub">Professional roles I have held and contributed to.</p>
+  <div class="timeline">
+    <div class="tcard">
+      <div class="tcard-icon"><i class="ti ti-cpu"></i></div>
+      <div>
+        <div class="tcard-role">AI Data Analyst</div>
+        <div class="tcard-company">Current Role</div>
+        <div class="tcard-period">Present</div>
+        <div class="tcard-desc">Analyzing and annotating data to train and evaluate AI models. Ensuring data quality, labeling accuracy, and consistency across large datasets.</div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-icon"><i class="ti ti-photo"></i></div>
+      <div>
+        <div class="tcard-role">Photo Annotator</div>
+        <div class="tcard-company">Arc Annotation</div>
+        <div class="tcard-period">~3–4 months</div>
+        <div class="tcard-desc">Annotated and labeled images for machine learning pipelines. Worked with bounding boxes, segmentation, and classification tasks to produce high-quality training data.</div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-icon"><i class="ti ti-search"></i></div>
+      <div>
+        <div class="tcard-role">SEO Specialist</div>
+        <div class="tcard-company">Codeartistry</div>
+        <div class="tcard-period">1 year</div>
+        <div class="tcard-desc">Performed on-page and basic off-page SEO. Conducted keyword research, optimized content, managed meta tags, and monitored site performance to improve search rankings.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="sec-tag">What I can do</div>
+  <div class="sec-title">Skills</div>
+  <p class="sec-sub">A mix of technical, creative, and analytical capabilities.</p>
+  <div class="skills-grid">
+    <div class="skill-cat">
+      <h3><i class="ti ti-cpu"></i> AI & Data</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">Data Annotation</span>
+        <span class="skill-pill">Image Labeling</span>
+        <span class="skill-pill">AI Model Evaluation</span>
+        <span class="skill-pill">Data Quality</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <h3><i class="ti ti-search"></i> SEO & Marketing</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">On-page SEO</span>
+        <span class="skill-pill">Keyword Research</span>
+        <span class="skill-pill">Digital Marketing</span>
+        <span class="skill-pill">Content Optimization</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <h3><i class="ti ti-palette"></i> Design</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">Canva (Medium)</span>
+        <span class="skill-pill">Social Media Graphics</span>
+        <span class="skill-pill">Visual Content</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <h3><i class="ti ti-user"></i> Soft Skills</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">Attention to Detail</span>
+        <span class="skill-pill">English Communication</span>
+        <span class="skill-pill">Team Collaboration</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="sec-tag">Let's connect</div>
+  <div class="sec-title">Contact</div>
+  <p class="sec-sub">Open to new opportunities, collaborations, and conversations.</p>
+  <div class="contact-grid">
+    <div class="citem">
+      <i class="ti ti-mail"></i>
+      <div>
+        <div class="clabel">Email</div>
+        <div class="cval">Ibrahimwalid.189@gmail.com</div>
+      </div>
+    </div>
+    <div class="citem">
+      <i class="ti ti-phone"></i>
+      <div>
+        <div class="clabel">Phone</div>
+        <div class="cval">01865539204</div>
+      </div>
+    </div>
+    <div class="citem">
+      <i class="ti ti-map-pin"></i>
+      <div>
+        <div class="clabel">Location</div>
+        <div class="cval">Dhaka-1000, Bangladesh</div>
+      </div>
+    </div>
+    <div class="citem">
+      <i class="ti ti-clock"></i>
+      <div>
+        <div class="clabel">Availability</div>
+        <div class="cval">Open to work · Remote & On-site</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-copy">© 2026 MD. Ibrahim Chowdhury</span>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
